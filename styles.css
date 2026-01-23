@@ -1,0 +1,59 @@
+.payment-processor {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #f7f7f7;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.payment-processor h2 {
+  margin-top: 0;
+}
+
+.payment-processor label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.payment-processor label small {
+  color: #666;
+  font-size: 12px;
+}
+
+.payment-processor input[type="text"], .payment-processor input[type="number"], .payment-processor input[type="email"], .payment-processor input[type="password"] {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.payment-processor input[type="submit"] {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.payment-processor input[type="submit"]:hover {
+  background-color: #3e8e41;
+}
+
+.payment-processor input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.payment-processor .error {
+  color: #f00;
+}
+
+.payment-processor .success {
+  color: #0f0;
+}
